@@ -26,9 +26,9 @@
 
 ### about me
 
-- Backend engineer
+- backend engineer
   
-- Interested in building things i like/want, writing clean code, and exploring better ways to solve problems.
+- interested in building things i like/want, writing clean code, and exploring better ways to solve problems.
 
 ### the stack
 
